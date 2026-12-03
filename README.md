@@ -1,11 +1,13 @@
 # ha-liquid-glass
 
+<!-- ha-marketplace:exclude-start -->
 [![Marketplace](https://img.shields.io/badge/Marketplace-Custom-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 [![HACS Validation](https://github.com/juju35/ha-liquid-glass/actions/workflows/hacs.yml/badge.svg)](https://github.com/juju35/ha-liquid-glass/actions/workflows/hacs.yml)
 [![Validate](https://github.com/juju35/ha-liquid-glass/actions/workflows/validate.yml/badge.svg)](https://github.com/juju35/ha-liquid-glass/actions/workflows/validate.yml)
 [![Release](https://img.shields.io/github/v/release/juju35/ha-liquid-glass)](https://github.com/juju35/ha-liquid-glass/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/juju35/ha-liquid-glass/blob/main/LICENSE)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/julienstep9)
+<!-- ha-marketplace:exclude-end -->
 
 <p align="center"><img src="https://raw.githubusercontent.com/juju35/ha-liquid-glass/main/images/icon.svg" alt="Liquid Glass" width="120"></p>
 
@@ -37,6 +39,7 @@ A more-info dialog stays readable: the surface is nearly opaque and the dashboar
 
 Home Assistant 2024.1 or later. The glass effect uses the CSS `backdrop-filter`; where a browser does not support it, the cards fall back to a solid translucent color and stay readable.
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 ### Via the Marketplace (recommended)
@@ -65,6 +68,7 @@ The Marketplace copies the theme to `/config/themes/`.
      themes: !include_dir_merge_named themes
    ```
 3. Restart Home Assistant.
+<!-- ha-marketplace:exclude-end -->
 
 ## Usage
 
