@@ -24,9 +24,9 @@ npx --yes jscpd@5.4.2 .
 ```
 
 ## Releasing — how it works here
-A release follows **every `feat` or `fix` merge** on `main` (the squash title) whose version (the top
-`CHANGELOG.md` entry) has no tag yet; `ci`/`docs`/`test`/`chore`/`refactor` merges publish nothing. Other
-bumps wait for the next feat/fix, or run the Release workflow by hand (`gh workflow run release.yml`). The
+**No merge publishes a release**, a `feat` or a `fix` included: a release is started by hand only, with the Release
+workflow (`gh workflow run release.yml`), when the maintainer asks for it. It publishes the version of `main` if it
+has no tag yet. The
 notes gather the CHANGELOG sections of every version since the previous tag. **Never create a tag by hand.**
 
 The `Version consistency` check (validate.yml) requires the **same version in every place**,
