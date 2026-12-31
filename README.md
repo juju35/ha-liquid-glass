@@ -11,6 +11,9 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/juju35/ha-liquid-glass/main/images/icon.svg" alt="Liquid Glass" width="120"></p>
 
+<p align="center">💛 <b>Free and open source.</b> Support my work with a coffee or a <a href="https://github.com/juju35/ha-liquid-glass">star on GitHub ⭐</a><br>
+<a href="https://buymeacoffee.com/julienstep9"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="36"></a></p>
+
 An Apple-style **Liquid Glass** theme for Home Assistant: frosted, translucent cards and side panel floating over a soft **gray gradient**, in **light and dark** modes. The glass is kept subtle so that cards and panels stay fully legible — high-contrast text, clear icons, and borders that lift every card off the background.
 
 [![Open your Home Assistant instance and open a repository inside the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=juju35&repository=ha-liquid-glass&category=theme)
